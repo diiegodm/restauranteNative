@@ -47,7 +47,7 @@ export default function UserLoggerScreen() {
   return (
     <View style={styles.viewInfo}>
      
-      <InfoUser userInfo={userInfo} />
+       <InfoUser userInfo={userInfo} /> 
 
       <Text >Account options</Text>
       <Button title="Cerrar sesión" 
@@ -63,7 +63,7 @@ export default function UserLoggerScreen() {
 const styles = StyleSheet.create({
   viewInfo: {
     minHeight: "100%",
-    backgroundColor: "#f2f2f2f2",
+    backgroundColor: "#f2f2f2",
     justifyContent: "center",
     alignItems: "center",
   },
